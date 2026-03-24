@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybergnn"
+version = "0.1.0"
+description = "Graph neural network system for cyber-attack detection"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Project Owner"}]
+dependencies = [
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "networkx>=3.2.1",
+    "scikit-learn>=1.4.0",
+    "torch>=2.2.0",
+    "torch-geometric>=2.5.0",
+    "PyYAML>=6.0.1",
+    "rich>=13.7.0",
+    "pytest>=8.1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

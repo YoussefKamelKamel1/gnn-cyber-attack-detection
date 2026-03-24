@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Data and outputs
+data/raw/
+data/processed/
+outputs/logs/
+outputs/models/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
